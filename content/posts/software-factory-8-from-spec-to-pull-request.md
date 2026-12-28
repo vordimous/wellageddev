@@ -2,18 +2,17 @@
 title: 'From Spec to Pull Request'
 date: 2026-12-27T21:00:00.000Z
 summary: 'You probably don''t need a new thing called a spec. You need a good knowledge base, well-structured tickets, and contracts that describe everything your system can do.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
 - software-factory
 - api
-- testing
 ---
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 8 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 8 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 Uber's agents work from task-level specs today, not full design docs. It's exploring a shared spec bundle for product managers, designers and engineers that would turn into a task board for agents to pick up.
 
@@ -101,3 +100,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | Specs and the shared bundle | 0:12:51 |
 | Foundations for real features | 0:12:51 |
 | What agents need to verify their work | 0:12:51 |
+
+Next: [Taking Toil Off Teams](/posts/software-factory-9-taking-toil-off-teams/)

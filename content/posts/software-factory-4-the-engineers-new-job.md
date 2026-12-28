@@ -2,7 +2,7 @@
 title: 'The Engineer''s New Job'
 date: 2026-12-27T17:00:00.000Z
 summary: 'Review is the new bulk of the work and thinking is the new bottleneck. Ownership is what keeps quality up, burnout down and junior engineers learning.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -12,7 +12,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 4 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 4 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 Uday Kiran Medisetty of Uber describes the job there now as specifying and reviewing, with much less typing. The amount of output to review, code and otherwise, has gone up maybe 5 or 10 times.
 
@@ -95,3 +95,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | Specifying, reviewing and new engineers | 1:05:27 |
 | The thought bottleneck, and packaging decisions | 1:07:21 |
 | Taste, judgment and accountability | 1:08:46 |
+
+Next: [Skills as the Shared Playbook](/posts/software-factory-5-skills-as-the-shared-playbook/)

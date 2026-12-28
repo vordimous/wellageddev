@@ -2,17 +2,16 @@
 title: 'Giving Agents a Map'
 date: 2026-12-27T19:00:00.000Z
 summary: 'Every team needs one central starting point for its knowledge. It can begin as a well-organized folder of Markdown and grow into a graph database only if you need it.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
 - software-factory
-- documentation
 ---
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 6 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 6 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 Uber built an internal assistant with access to all of its repositories, and found it could spend hundreds of turns working out which module mattered. Engineers carry a mental map of the company. Agents needed one too.
 
@@ -69,3 +68,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | What's in it | 0:44:30, 0:47:17 |
 | How agents use it | 0:47:17, 0:48:21 |
 | Populating and refreshing it | 0:49:30, 0:50:29 |
+
+Next: [Trusting Agent-Written Code](/posts/software-factory-7-trusting-agent-written-code/)

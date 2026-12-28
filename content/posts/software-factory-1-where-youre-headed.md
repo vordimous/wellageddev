@@ -2,7 +2,7 @@
 title: 'Where You''re Headed: The Software Factory'
 date: 2026-12-27T14:00:00.000Z
 summary: 'The stages from autocomplete to a supervised software factory, and why I think a small team should start with a light factory on each engineer''s desk.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -11,7 +11,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 1 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 1 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 This series is for someone building a brand new engineering team, or running one that hasn't really brought AI into its workflow yet. The company has said, "in 2027 we're going to kick off our AI initiatives," and now somebody has to work out what that means. I'm not going to explain AI from the ground up. I'm going to go in the order I think matters for getting a team started, upgraded and onboarded.
 
@@ -98,3 +98,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | Building blocks | 0:22:27 |
 | Build or buy | 0:51:08 |
 | What's next, and capability overhang | 1:09:20 |
+
+Next: [Getting People Started](/posts/software-factory-2-getting-people-started/)

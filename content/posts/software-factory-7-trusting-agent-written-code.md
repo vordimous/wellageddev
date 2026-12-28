@@ -2,17 +2,16 @@
 title: 'Trusting Agent-Written Code'
 date: 2026-12-27T20:00:00.000Z
 summary: 'Check the work where it''s written, treat the merge request as a record, and audit what''s actually going to production.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
 - software-factory
-- ci-cd
 ---
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 7 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 7 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 At least 70% of pull requests at Uber are built by agents. Here is how I think about trusting that code. (I'll say merge request, or MR, from here on. It's the same thing.)
 
@@ -76,3 +75,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | Checks before the PR | 0:15:40 |
 | AI code review | 0:15:40, 0:16:59 |
 | Self-healing CI | 0:16:59 |
+
+Next: [From Spec to Pull Request](/posts/software-factory-8-from-spec-to-pull-request/)

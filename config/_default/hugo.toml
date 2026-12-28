@@ -42,3 +42,11 @@ buildFuture = true
 # [services]
 #   [services.googleAnalytics]
 #     ID = 'G-MEASUREMENT_ID'
+
+# The software factory parts are reachable by link, but only the overview post
+# (software-factory-overview) appears in lists, tags, feeds and search.
+[[cascade]]
+  [cascade.build]
+    list = "never"
+  [cascade._target]
+    path = "/posts/software-factory-[1-9]-*"

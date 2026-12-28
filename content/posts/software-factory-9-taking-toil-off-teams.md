@@ -2,7 +2,7 @@
 title: 'Taking Toil Off Teams'
 date: 2026-12-27T22:00:00.000Z
 summary: 'Once the knowledge base and contracts exist, support answers and routine cleanup become work the factory can pick up.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -11,7 +11,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 9 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 9 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 This last part covers two kinds of work to hand over: support questions and routine cleanup. Both build on the knowledge base, skills and contracts from the earlier parts.
 
@@ -45,3 +45,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | --- | --- |
 | Support agents | 0:16:59 |
 | Cleanup campaigns | 0:19:53, 0:21:22 |
+
+Back to [the series overview](/posts/software-factory-overview/)

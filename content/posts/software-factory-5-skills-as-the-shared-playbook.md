@@ -2,7 +2,7 @@
 title: 'Skills as the Shared Playbook'
 date: 2026-12-27T18:00:00.000Z
 summary: 'Put AI skills in one shared repo, design them for more than developers, and write every one so a person or an agent can run it.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -11,7 +11,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 5 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 5 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 A shared skills repo is a really big deal, and it's something I've already started doing.
 
@@ -52,3 +52,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | One skill, run by a person or a service | 0:22:27, 0:25:04 |
 | The skills repository | 0:29:13 |
 | Evaluating skills and tracking usage | 0:30:10, 0:30:52, 0:31:16 |
+
+Next: [Giving Agents a Map](/posts/software-factory-6-giving-agents-a-map/)

@@ -2,7 +2,7 @@
 title: 'Spending Wisely from Day One'
 date: 2026-12-27T16:00:00.000Z
 summary: 'Make AI spend visible to the people doing the spending, make upgrades easy to approve, and turn repeated agent work into scripts.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -12,7 +12,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 3 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 3 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 No engineer is working maliciously to burn money. But engineers are very often trying to optimize things, run big data sets and run big test suites. Taking a step back to think about cost, or realizing it's going to be higher than expected, is really hard to be disciplined about. That's no fault of the company or the engineer.
 
@@ -76,3 +76,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | Code mode | 0:54:18 |
 | Pushback on limits, and flat cost | 1:00:20 |
 | Showback and chargeback | 1:02:43, 1:04:51 |
+
+Next: [The Engineer's New Job](/posts/software-factory-4-the-engineers-new-job/)

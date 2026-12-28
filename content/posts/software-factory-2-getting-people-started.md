@@ -2,7 +2,7 @@
 title: 'Getting People Started'
 date: 2026-12-27T15:00:00.000Z
 summary: 'Rolling AI out to a team is mostly about making space for people to talk, tinker and share, and about putting firm guardrails around non-technical builders.'
-draft: true
+draft: false
 tags:
 - ai
 - software-engineering
@@ -12,7 +12,7 @@ tags:
 
 > AI-assisted: The ideas and opinions here come from my own notes. Claude drafted the post from those notes and from the podcast transcript linked under Sources.
 
-*Part 2 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
+*Part 2 of 9 in [a series on starting an AI-assisted engineering team](/posts/software-factory-overview/), using Uber's software factory as the reference point.*
 
 Rollout is super important, and also really, really difficult.
 
@@ -83,3 +83,5 @@ The Uber details come from Uday Kiran Medisetty of Uber, interviewed by Matt Mer
 | The setup wrapper | 0:26:14 |
 | Non-engineers | 0:40:55, 0:42:43 |
 | Rollout | 0:57:01, 0:57:47 |
+
+Next: [Spending Wisely from Day One](/posts/software-factory-3-spending-wisely/)
