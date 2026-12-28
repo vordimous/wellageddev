@@ -24,7 +24,7 @@ OpenTelemetry is easy to wrap into everything these days, especially around agen
 
 Have a clear, open channel about what engineers are spending money on and what they're doing with it. The extra effort benefits both sides, because the engineer is fully aware of the impact when they make a decision. It needs to be a conscious, positive effort. We all need to see what we're spending, and we help each person optimize their workflow so the company's spending is optimized.
 
-Uber does this with a status line in its coding tools. It shows the model, month-to-date spend and the cost of the current session in dollars. Medisetty's example was that if you let a very large context miss the cache, you immediately see the number go up by $7 or $8.
+Uber does this with a status line in its coding tools. It shows the model, month-to-date spend and the cost of the current session in dollars. Uday Kiran Medisetty of Uber gave an example: if you let a very large context miss the cache, you immediately see the number go up by $7 or $8.
 
 Visible spend helps with decisions above the individual too:
 
@@ -43,8 +43,6 @@ Then make upgrading really low friction. A decision maker, like a manager at the
 ## Explain the limits
 
 Uber set a default context limit of 400K tokens, based on data about cost per request and cache misses. Engineers used to 1 million weren't happy. The response was to allow overrides where possible and to show people the data behind the decision. The baseline spend limit is also set high, at around the 95th percentile or above, so only a few people ever hit it.
-
-That's the same point as visibility. If people can see what a choice costs, a default is a lot easier to explain.
 
 ## Code mode
 

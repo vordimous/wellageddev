@@ -82,7 +82,7 @@ Well-defined contracts also make it easier for an agent, and even a human, to th
 
 I've done many tests where an agent looks at an existing end-to-end suite and starts making little mutations. It finds where the spec or contracts aren't rigidly defining something, and looks for a way to break it. The end-to-end tests give it the agency to go click in the UI and try, using Playwright and similar tools.
 
-Medisetty listed what an agent needs to check its own work in a complex app: how to provision test accounts, how to get from login to the right screen, and which tests apply. My answer is the Playwright scripts and Gherkin specs. They teach agents how to do all of that. And because they're open, well-known standards, almost every model has trained on them, so it's completely agent agnostic.
+Uday Kiran Medisetty of Uber listed what an agent needs to check its own work in a complex app: how to provision test accounts, how to get from login to the right screen, and which tests apply. My answer is the Playwright scripts and Gherkin specs. They teach agents how to do all of that. And because they're open, well-known standards, almost every model has trained on them, so it's completely agent agnostic.
 
 ## Documentation comes out the other end
 

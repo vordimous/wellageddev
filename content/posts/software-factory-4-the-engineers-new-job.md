@@ -14,7 +14,7 @@ tags:
 
 *Part 4 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
 
-Medisetty describes the job at Uber now as specifying and reviewing, with much less typing. The amount of output to review, code and otherwise, has gone up maybe 5 or 10 times.
+Uday Kiran Medisetty of Uber describes the job there now as specifying and reviewing, with much less typing. The amount of output to review, code and otherwise, has gone up maybe 5 or 10 times.
 
 A team's best plan for that is well-defined, repeatable structures, policies and systems.
 

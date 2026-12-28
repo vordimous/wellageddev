@@ -20,7 +20,7 @@ The surface-level version is a lunch and learn. Get everyone in a room and show 
 
 So it's hard to get right, and there's still a lot of hidden value for the people who need that extra teaching and guidance.
 
-Uber's answer is many channels at once. Medisetty described a Slack channel, monthly showcases, newsletters, brown-bag sessions at each site, a hackathon and a yearly tech day. The reasoning is that people often need to hear success stories from engineers they trust before they change how they work. Here is how I'd get the same effect on a smaller team.
+Uber's answer is many channels at once. Uday Kiran Medisetty of Uber described a Slack channel, monthly showcases, newsletters, brown-bag sessions at each site, a hackathon and a yearly tech day. The reasoning is that people often need to hear success stories from engineers they trust before they change how they work. Here is how I'd get the same effect on a smaller team.
 
 ## Start with a regular technical review
 
@@ -42,7 +42,7 @@ At whole-company scale you need to create the space and also influence the discu
 
 ## Hackathons aren't just for big companies
 
-About 200 teams formed for Uber's hackathon last December, and Medisetty said an event like that changes how people approach their work afterward.
+About 200 teams formed for Uber's hackathon in December 2025, and Medisetty said an event like that changes how people approach their work afterward.
 
 Smaller companies tend not to do them, for the same reason they wouldn't build internal tools: the ROI and the number of engineers make it not worth it. AI changed that script. It's a good reason to lean in regardless of company size. Even with 3 engineers, a small, informal tech review can turn into a company-wide technical all-hands.
 

@@ -14,7 +14,7 @@ tags:
 
 *Part 7 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
 
-At least 70% of pull requests at Uber are built by agents. If your team goes anywhere near that, you need a way to trust code nobody typed. (I'll say merge request, or MR, from here on. It's the same thing.)
+At least 70% of pull requests at Uber are built by agents. Here is how I think about trusting that code. (I'll say merge request, or MR, from here on. It's the same thing.)
 
 ## Keep visibility on every factory
 
@@ -54,7 +54,7 @@ You don't know how many features changed right after they were merged, or how of
 
 AI code review is great. Between code owners identifying the risky stuff and good AI reviews, you get reasonable confidence you can act on. When a very light change has almost no impact and the AI review is highly confident, that gives you a lot of freedom. Small decisions that would normally tire people out just don't need to be thought about.
 
-Measure it, too. About 40% of all review comments at Uber come from AI, and about 70% of those get addressed. Uber knows because it checks whether the code changed in the next iteration. Medisetty's point was that at 10%, the comments would just be noise.
+Measure it, too. About 40% of all review comments at Uber come from AI, and about 70% of those get addressed. Uber knows because it checks whether the code changed in the next iteration. As Uday Kiran Medisetty of Uber put it, at 10% the comments would just be noise.
 
 ## Self-healing pipelines
 

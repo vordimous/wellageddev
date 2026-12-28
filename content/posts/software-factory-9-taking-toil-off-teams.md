@@ -13,11 +13,11 @@ tags:
 
 *Part 9 of 9 in a series on starting an AI-assisted engineering team, using Uber's software factory as the reference point.*
 
-The last step is where the earlier ones pay off. With a central knowledge base, shared skills and good contracts, a lot of the work that quietly eats a team's week can be handed over.
+This last part covers two kinds of work to hand over: support questions and routine cleanup. Both build on the knowledge base, skills and contracts from the earlier parts.
 
 ## Support agents
 
-Uber's teams get thousands of support questions a month in Slack. Teams can create their own support agent with their own context, and the typical time to an answer has improved a lot compared to last year.
+Uber's teams get thousands of support questions a month in Slack. Teams can create their own support agent with their own context, and the typical time to an answer has improved a lot year over year.
 
 This lines up with my philosophy on skills meant to be used outside the engineering team. If the central knowledge base is intelligent enough about how the system works, all you really need is a couple of skills.
 
